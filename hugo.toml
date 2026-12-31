@@ -5,6 +5,12 @@ baseURL = 'https://huaoyan.top/'
 locale = 'zh-cn'
 title = "Huaoyan's Blog"
 
+# Enable emoji in content
+enableEmoji = true
+
+# Always build future-dated posts (so pre-written articles publish on schedule)
+buildFuture = true
+
 # ============================================================
 # Hugo Modules
 # ============================================================
@@ -15,11 +21,6 @@ title = "Huaoyan's Blog"
 # ============================================================
 # Content Settings
 # ============================================================
-# Enable emoji in content
-enableEmoji = true
-
-# Always build future-dated posts (so pre-written articles publish on schedule)
-buildFuture = true
 
 [permalinks]
   posts = '/posts/:year/:slugorcontentbasename/'
